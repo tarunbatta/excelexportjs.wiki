@@ -1,6 +1,6 @@
 ### Features
 1. Supported on all jQuery compliant browsers.
-2. Supports both DOM / JSON / XML data objects.
+2. Supports both DOM / JSON / XML / JqGrid data objects.
 3. Feature to provide custom header to a column.
 4. Feature to provide custom width to a column.
 5. Feature to hide a column in exported excel sheet.
