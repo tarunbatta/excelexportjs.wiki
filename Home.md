@@ -28,7 +28,7 @@
 
             $("#dvjson").btechco_excelexport({
                 containerid: "dvjson"
-                , datatype: $treedatatype.Json
+                , datatype: $datatype.Json
                 , dataset: dataobj
                 , columns: [
                     { headertext: "S.No.", datatype: "number", datafield: "id", ishidden: false }
@@ -45,7 +45,7 @@
 
             $("#dvxml").btechco_excelexport({
                 containerid: "dvxml"
-                , datatype: $treedatatype.Xml
+                , datatype: $datatype.Xml
                 , dataset: dataobj
                 , columns: [
                     { headertext: "S.No.", datatype: "string", datafield: "id", ishidden: false, width: "50px" }
