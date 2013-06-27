@@ -12,6 +12,13 @@
 3. Add jquery.base64.js in your solution.
 4. Enjoy.
 
+### Supported Browsers
+1. Chrome, supported in all versions
+2. Firefox, supported in all versions
+3. Internet Explorer, above 9.0
+4. Opera, supported since 7.2
+5. Safari, supported in all versions
+
 ###  Example
 1. Create a container div,
 ```
